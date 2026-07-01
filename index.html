@@ -1,0 +1,1205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products</title>
+  <style>
+:root{--bg:#f4f1eb;--card:#fff;--text:#111;--muted:#666;--line:#d9d2c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+header{padding:28px 24px;border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+.header-row{max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;align-items:end;gap:20px}
+h1{margin:0;font-size:34px;letter-spacing:-.04em}
+.count{color:var(--muted);font-size:14px;margin-top:6px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+input,select{height:42px;border:1px solid var(--line);border-radius:8px;background:white;padding:0 12px;min-width:150px}
+#search{min-width:260px}
+main{max-width:1400px;margin:0 auto;padding:24px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.product{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.photo{aspect-ratio:4/5;background:#eee;border-bottom:1px solid var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.info{padding:14px}
+.topline{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:10px}
+h2{font-size:17px;line-height:1.2;margin:0 0 12px}
+dl{margin:0;display:grid;gap:7px}
+dl div{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #eee;padding-top:7px}
+dt{color:var(--muted)}
+dd{margin:0;text-align:right;font-weight:600}
+.price{font-weight:700;margin:14px 0 0}
+.more-photos{margin-top:12px;border-top:1px solid #eee;padding-top:10px}
+summary{cursor:pointer;font-weight:700;font-size:14px}
+.extra-gallery{display:grid;gap:10px;margin-top:10px}
+.extra-gallery img{width:100%;border-radius:8px;border:1px solid var(--line)}
+.hidden{display:none!important}
+.empty{display:none;text-align:center;padding:80px 20px;color:var(--muted);font-size:18px}
+.empty.show{display:block}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){.header-row{display:block}.controls{justify-content:flex-start;margin-top:18px}.grid{grid-template-columns:repeat(2,1fr)}#search{min-width:100%;width:100%}}
+@media(max-width:480px){main{padding:12px}.grid{grid-template-columns:1fr}.controls>*{width:100%;min-width:100%}}
+</style>
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <div>
+        <h1>Products</h1>
+        <div class="count"><span id="visibleCount">53</span> of 53 items</div>
+      </div>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search products">
+        <select id="category"><option value="">All categories</option><option value="Button-Ups/Polos">Button-Ups/Polos</option><option value="Hoodies/Jackets">Hoodies/Jackets</option><option value="Jackets">Jackets</option><option value="Pants">Pants</option><option value="Shorts">Shorts</option><option value="Sweatpants">Sweatpants</option><option value="T-Shirts">T-Shirts</option></select>
+        <select id="brand"><option value="">All brands</option><option value="A.W. Dunmore">A.W. Dunmore</option><option value="Adidas">Adidas</option><option value="Airwalk">Airwalk</option><option value="Axdal A/S">Axdal A/S</option><option value="Billabong">Billabong</option><option value="Birdland">Birdland</option><option value="Birdland NYC">Birdland NYC</option><option value="Bob Marley">Bob Marley</option><option value="Boston Celtics">Boston Celtics</option><option value="Brooks Brothers">Brooks Brothers</option><option value="Burberry">Burberry</option><option value="Calvin Klein">Calvin Klein</option><option value="Carrera">Carrera</option><option value="Champion">Champion</option><option value="Columbia">Columbia</option><option value="Dickies">Dickies</option><option value="E-Wear Products">E-Wear Products</option><option value="Eddie Bauer">Eddie Bauer</option><option value="GAP">GAP</option><option value="George">George</option><option value="Harvard University">Harvard University</option><option value="Hurley">Hurley</option><option value="Kirkland Signature">Kirkland Signature</option><option value="Levi&#x27;s">Levi&#x27;s</option><option value="Nike">Nike</option><option value="Outkast">Outkast</option><option value="Rifle">Rifle</option><option value="Sonoma">Sonoma</option><option value="Tactics">Tactics</option><option value="Unknown">Unknown</option><option value="Vans">Vans</option><option value="Wave Rider Surf Co.">Wave Rider Surf Co.</option><option value="Wrangler">Wrangler</option><option value="Wrangler Workwear">Wrangler Workwear</option></select>
+        <select id="size"><option value="">All sizes</option><option value="34x32">34x32</option><option value="36x34">36x34</option><option value="L">L</option><option value="M">M</option><option value="M, fits L">M, fits L</option><option value="M/L">M/L</option><option value="Need size">Need size</option><option value="XL">XL</option></select>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="grid">
+      
+      <article class="product" data-search="vans essential shorts vans shorts m dark green sh-001" data-category="Shorts" data-brand="Vans" data-size="M">
+        <div class="photo">
+          <img src="assets/products/sh-001-front.jpg" alt="Vans Essential Shorts">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>SH-001</span>
+            <span>#1</span>
+          </div>
+          <h2>Vans Essential Shorts</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Vans</dd></div>
+            <div><dt>Category</dt><dd>Shorts</dd></div>
+            <div><dt>Size</dt><dd>M</dd></div>
+            <div><dt>Color</dt><dd>Dark Green</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="nike basketball shorts nike shorts m navy sh-002" data-category="Shorts" data-brand="Nike" data-size="M">
+        <div class="photo">
+          <img src="assets/products/sh-002-front.jpg" alt="Nike Basketball Shorts">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>SH-002</span>
+            <span>#2</span>
+          </div>
+          <h2>Nike Basketball Shorts</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Nike</dd></div>
+            <div><dt>Category</dt><dd>Shorts</dd></div>
+            <div><dt>Size</dt><dd>M</dd></div>
+            <div><dt>Color</dt><dd>Navy</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="celtics basketball shorts boston celtics shorts m black / green sh-003" data-category="Shorts" data-brand="Boston Celtics" data-size="M">
+        <div class="photo">
+          <img src="assets/products/sh-003-front.jpg" alt="Celtics Basketball Shorts">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>SH-003</span>
+            <span>#3</span>
+          </div>
+          <h2>Celtics Basketball Shorts</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Boston Celtics</dd></div>
+            <div><dt>Category</dt><dd>Shorts</dd></div>
+            <div><dt>Size</dt><dd>M</dd></div>
+            <div><dt>Color</dt><dd>Black / Green</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="genuine leather jacket e-wear products jackets m, fits l dark brown jk-001" data-category="Jackets" data-brand="E-Wear Products" data-size="M, fits L">
+        <div class="photo">
+          <img src="assets/products/jk-001-front.jpg" alt="Genuine Leather Jacket">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>JK-001</span>
+            <span>#4</span>
+          </div>
+          <h2>Genuine Leather Jacket</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>E-Wear Products</dd></div>
+            <div><dt>Category</dt><dd>Jackets</dd></div>
+            <div><dt>Size</dt><dd>M, fits L</dd></div>
+            <div><dt>Color</dt><dd>Dark Brown</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="burberry london pants burberry pants need size brown pt-001" data-category="Pants" data-brand="Burberry" data-size="Need size">
+        <div class="photo">
+          <img src="assets/products/pt-001-front.jpg" alt="Burberry London Pants">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PT-001</span>
+            <span>#5</span>
+          </div>
+          <h2>Burberry London Pants</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Burberry</dd></div>
+            <div><dt>Category</dt><dd>Pants</dd></div>
+            <div><dt>Size</dt><dd>Need size</dd></div>
+            <div><dt>Color</dt><dd>Brown</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="adidas basketball shorts adidas shorts m royal blue sh-004" data-category="Shorts" data-brand="Adidas" data-size="M">
+        <div class="photo">
+          <img src="assets/products/sh-004-front.jpg" alt="Adidas Basketball Shorts">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>SH-004</span>
+            <span>#6</span>
+          </div>
+          <h2>Adidas Basketball Shorts</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Adidas</dd></div>
+            <div><dt>Category</dt><dd>Shorts</dd></div>
+            <div><dt>Size</dt><dd>M</dd></div>
+            <div><dt>Color</dt><dd>Royal Blue</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="wrangler carpenter jeans wrangler pants 34x32 medium wash pt-002" data-category="Pants" data-brand="Wrangler" data-size="34x32">
+        <div class="photo">
+          <img src="assets/products/pt-002-front.jpg" alt="Wrangler Carpenter Jeans">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PT-002</span>
+            <span>#7</span>
+          </div>
+          <h2>Wrangler Carpenter Jeans</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Wrangler</dd></div>
+            <div><dt>Category</dt><dd>Pants</dd></div>
+            <div><dt>Size</dt><dd>34x32</dd></div>
+            <div><dt>Color</dt><dd>Medium Wash</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="carrera classic pants carrera pants 34x32 navy pt-003" data-category="Pants" data-brand="Carrera" data-size="34x32">
+        <div class="photo">
+          <img src="assets/products/pt-003-front.jpg" alt="Carrera Classic Pants">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PT-003</span>
+            <span>#8</span>
+          </div>
+          <h2>Carrera Classic Pants</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Carrera</dd></div>
+            <div><dt>Category</dt><dd>Pants</dd></div>
+            <div><dt>Size</dt><dd>34x32</dd></div>
+            <div><dt>Color</dt><dd>Navy</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="champion chico state sweatpants champion sweatpants m black sw-001" data-category="Sweatpants" data-brand="Champion" data-size="M">
+        <div class="photo">
+          <img src="assets/products/sw-001-front.jpg" alt="Champion Chico State Sweatpants">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>SW-001</span>
+            <span>#9</span>
+          </div>
+          <h2>Champion Chico State Sweatpants</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Champion</dd></div>
+            <div><dt>Category</dt><dd>Sweatpants</dd></div>
+            <div><dt>Size</dt><dd>M</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="harvard university sweatpants harvard university sweatpants m/l heather gray sw-002" data-category="Sweatpants" data-brand="Harvard University" data-size="M/L">
+        <div class="photo">
+          <img src="assets/products/sw-002-front.jpg" alt="Harvard University Sweatpants">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>SW-002</span>
+            <span>#10</span>
+          </div>
+          <h2>Harvard University Sweatpants</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Harvard University</dd></div>
+            <div><dt>Category</dt><dd>Sweatpants</dd></div>
+            <div><dt>Size</dt><dd>M/L</dd></div>
+            <div><dt>Color</dt><dd>Heather Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="dickies work pants dickies pants 34x32 navy pt-004" data-category="Pants" data-brand="Dickies" data-size="34x32">
+        <div class="photo">
+          <img src="assets/products/pt-004-front.jpg" alt="Dickies Work Pants">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PT-004</span>
+            <span>#11</span>
+          </div>
+          <h2>Dickies Work Pants</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Dickies</dd></div>
+            <div><dt>Category</dt><dd>Pants</dd></div>
+            <div><dt>Size</dt><dd>34x32</dd></div>
+            <div><dt>Color</dt><dd>Navy</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="classic corduroy pants unknown pants 34x32 black pt-005" data-category="Pants" data-brand="Unknown" data-size="34x32">
+        <div class="photo">
+          <img src="assets/products/pt-005-front.jpg" alt="Classic Corduroy Pants">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PT-005</span>
+            <span>#12</span>
+          </div>
+          <h2>Classic Corduroy Pants</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>Pants</dd></div>
+            <div><dt>Size</dt><dd>34x32</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="levi&#x27;s 501 original fit jeans levi&#x27;s pants 36x34 light wash blue pt-006" data-category="Pants" data-brand="Levi&#x27;s" data-size="36x34">
+        <div class="photo">
+          <img src="assets/products/pt-006-front.jpg" alt="Levi&#x27;s 501 Original Fit Jeans">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PT-006</span>
+            <span>#13</span>
+          </div>
+          <h2>Levi&#x27;s 501 Original Fit Jeans</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Levi&#x27;s</dd></div>
+            <div><dt>Category</dt><dd>Pants</dd></div>
+            <div><dt>Size</dt><dd>36x34</dd></div>
+            <div><dt>Color</dt><dd>Light Wash Blue</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="carrera classic pants carrera pants 34x32 gray pt-007" data-category="Pants" data-brand="Carrera" data-size="34x32">
+        <div class="photo">
+          <img src="assets/products/pt-007-front.jpg" alt="Carrera Classic Pants">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PT-007</span>
+            <span>#14</span>
+          </div>
+          <h2>Carrera Classic Pants</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Carrera</dd></div>
+            <div><dt>Category</dt><dd>Pants</dd></div>
+            <div><dt>Size</dt><dd>34x32</dd></div>
+            <div><dt>Color</dt><dd>Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="eddie bauer full-zip hoodie eddie bauer hoodies/jackets l heather gray hd-001" data-category="Hoodies/Jackets" data-brand="Eddie Bauer" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-001-front.jpg" alt="Eddie Bauer Full-Zip Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-001</span>
+            <span>#15</span>
+          </div>
+          <h2>Eddie Bauer Full-Zip Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Eddie Bauer</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Heather Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="dark green full-zip hoodie unknown hoodies/jackets l dark green hd-002" data-category="Hoodies/Jackets" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-002-front.jpg" alt="Dark Green Full-Zip Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-002</span>
+            <span>#16</span>
+          </div>
+          <h2>Dark Green Full-Zip Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Dark Green</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="kirkland quarter-zip fleece kirkland signature hoodies/jackets l brown fl-001" data-category="Hoodies/Jackets" data-brand="Kirkland Signature" data-size="L">
+        <div class="photo">
+          <img src="assets/products/fl-001-front.jpg" alt="Kirkland Quarter-Zip Fleece">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>FL-001</span>
+            <span>#17</span>
+          </div>
+          <h2>Kirkland Quarter-Zip Fleece</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Kirkland Signature</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Brown</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="nike pullover hoodie nike hoodies/jackets l maroon hd-003" data-category="Hoodies/Jackets" data-brand="Nike" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-003-front.jpg" alt="Nike Pullover Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-003</span>
+            <span>#18</span>
+          </div>
+          <h2>Nike Pullover Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Nike</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Maroon</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="gray puffer jacket unknown hoodies/jackets m gray jk-002" data-category="Hoodies/Jackets" data-brand="Unknown" data-size="M">
+        <div class="photo">
+          <img src="assets/products/jk-002-front.jpg" alt="Gray Puffer Jacket">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>JK-002</span>
+            <span>#19</span>
+          </div>
+          <h2>Gray Puffer Jacket</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>M</dd></div>
+            <div><dt>Color</dt><dd>Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="i love italia hoodie unknown hoodies/jackets l purple hd-004" data-category="Hoodies/Jackets" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-004-front.jpg" alt="I Love Italia Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-004</span>
+            <span>#20</span>
+          </div>
+          <h2>I Love Italia Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Purple</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="billabong full-zip hoodie billabong hoodies/jackets l light green hd-005" data-category="Hoodies/Jackets" data-brand="Billabong" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-005-front.jpg" alt="Billabong Full-Zip Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-005</span>
+            <span>#21</span>
+          </div>
+          <h2>Billabong Full-Zip Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Billabong</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Light Green</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="bob marley rebel music t-shirt bob marley t-shirts l brown ts-001" data-category="T-Shirts" data-brand="Bob Marley" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-001-front.jpg" alt="Bob Marley Rebel Music T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-001</span>
+            <span>#22</span>
+          </div>
+          <h2>Bob Marley Rebel Music T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Bob Marley</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Brown</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="amsterdam bicycle t-shirt unknown t-shirts l black ts-002" data-category="T-Shirts" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-002-front.jpg" alt="Amsterdam Bicycle T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-002</span>
+            <span>#23</span>
+          </div>
+          <h2>Amsterdam Bicycle T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="wrangler western plaid shirt wrangler button-ups/polos l black / gray / white bu-001" data-category="Button-Ups/Polos" data-brand="Wrangler" data-size="L">
+        <div class="photo">
+          <img src="assets/products/bu-001-front.jpg" alt="Wrangler Western Plaid Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>BU-001</span>
+            <span>#24</span>
+          </div>
+          <h2>Wrangler Western Plaid Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Wrangler</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Black / Gray / White</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="wrangler workwear long sleeve tee wrangler workwear t-shirts l navy ls-001" data-category="T-Shirts" data-brand="Wrangler Workwear" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ls-001-front.jpg" alt="Wrangler Workwear Long Sleeve Tee">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>LS-001</span>
+            <span>#25</span>
+          </div>
+          <h2>Wrangler Workwear Long Sleeve Tee</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Wrangler Workwear</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Navy</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="wy&#x27;east education association t-shirt unknown t-shirts l teal blue ts-003" data-category="T-Shirts" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-003-front.jpg" alt="Wy&#x27;East Education Association T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-003</span>
+            <span>#26</span>
+          </div>
+          <h2>Wy&#x27;East Education Association T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Teal Blue</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="birdland new york city t-shirt birdland t-shirts l black ts-004" data-category="T-Shirts" data-brand="Birdland" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-004-front.jpg" alt="Birdland New York City T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-004</span>
+            <span>#27</span>
+          </div>
+          <h2>Birdland New York City T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Birdland</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="outkast graphic t-shirt outkast t-shirts l black ts-005" data-category="T-Shirts" data-brand="Outkast" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-005-front.jpg" alt="Outkast Graphic T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-005</span>
+            <span>#28</span>
+          </div>
+          <h2>Outkast Graphic T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Outkast</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="birdland jazz corner t-shirt birdland nyc t-shirts l black ts-006" data-category="T-Shirts" data-brand="Birdland NYC" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-006-front.jpg" alt="Birdland Jazz Corner T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-006</span>
+            <span>#29</span>
+          </div>
+          <h2>Birdland Jazz Corner T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Birdland NYC</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="champion chico state herencia hispana tee champion t-shirts l red ts-007" data-category="T-Shirts" data-brand="Champion" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-007-front.jpg" alt="Champion Chico State Herencia Hispana Tee">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-007</span>
+            <span>#30</span>
+          </div>
+          <h2>Champion Chico State Herencia Hispana Tee</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Champion</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Red</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="george classic polo shirt george button-ups/polos l white po-001" data-category="Button-Ups/Polos" data-brand="George" data-size="L">
+        <div class="photo">
+          <img src="assets/products/po-001-front.jpg" alt="George Classic Polo Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PO-001</span>
+            <span>#31</span>
+          </div>
+          <h2>George Classic Polo Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>George</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>White</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="costa rica pura vida t-shirt unknown t-shirts l heather gray ts-008" data-category="T-Shirts" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-008-front.jpg" alt="Costa Rica Pura Vida T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-008</span>
+            <span>#32</span>
+          </div>
+          <h2>Costa Rica Pura Vida T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Heather Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="wave rider surf co. t-shirt wave rider surf co. t-shirts l heather blue / gray ts-009" data-category="T-Shirts" data-brand="Wave Rider Surf Co." data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-009-front.jpg" alt="Wave Rider Surf Co. T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-009</span>
+            <span>#33</span>
+          </div>
+          <h2>Wave Rider Surf Co. T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Wave Rider Surf Co.</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Heather Blue / Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          <details class="more-photos"><summary>View extra photo</summary><div class="extra-gallery"><img src="assets/products/ts-009-back.jpg" alt="Wave Rider Surf Co. T-Shirt photo 1"></div></details>
+        </div>
+      </article>
+    
+      <article class="product" data-search="calvin klein essential t-shirt calvin klein t-shirts l red ts-010" data-category="T-Shirts" data-brand="Calvin Klein" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-010-front.jpg" alt="Calvin Klein Essential T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-010</span>
+            <span>#34</span>
+          </div>
+          <h2>Calvin Klein Essential T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Calvin Klein</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Red</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="eddie bauer tropical button-up eddie bauer button-ups/polos l light blue bu-002" data-category="Button-Ups/Polos" data-brand="Eddie Bauer" data-size="L">
+        <div class="photo">
+          <img src="assets/products/bu-002-front.jpg" alt="Eddie Bauer Tropical Button-Up">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>BU-002</span>
+            <span>#35</span>
+          </div>
+          <h2>Eddie Bauer Tropical Button-Up</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Eddie Bauer</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Light Blue</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="gap textured button-up gap button-ups/polos l charcoal bu-003" data-category="Button-Ups/Polos" data-brand="GAP" data-size="L">
+        <div class="photo">
+          <img src="assets/products/bu-003-front.jpg" alt="GAP Textured Button-Up">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>BU-003</span>
+            <span>#36</span>
+          </div>
+          <h2>GAP Textured Button-Up</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>GAP</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Charcoal</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="a.w. dunmore button-up a.w. dunmore button-ups/polos l sage green bu-004" data-category="Button-Ups/Polos" data-brand="A.W. Dunmore" data-size="L">
+        <div class="photo">
+          <img src="assets/products/bu-004-front.jpg" alt="A.W. Dunmore Button-Up">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>BU-004</span>
+            <span>#37</span>
+          </div>
+          <h2>A.W. Dunmore Button-Up</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>A.W. Dunmore</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Sage Green</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="classic black polo unknown button-ups/polos l black po-002" data-category="Button-Ups/Polos" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/po-002-front.jpg" alt="Classic Black Polo">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PO-002</span>
+            <span>#38</span>
+          </div>
+          <h2>Classic Black Polo</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="columbia full-zip fleece jacket columbia hoodies/jackets l gray fl-002" data-category="Hoodies/Jackets" data-brand="Columbia" data-size="L">
+        <div class="photo">
+          <img src="assets/products/fl-002-front.jpg" alt="Columbia Full-Zip Fleece Jacket">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>FL-002</span>
+            <span>#39</span>
+          </div>
+          <h2>Columbia Full-Zip Fleece Jacket</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Columbia</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="rifle 58 hoodie rifle hoodies/jackets l dark green hd-006" data-category="Hoodies/Jackets" data-brand="Rifle" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-006-front.jpg" alt="Rifle 58 Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-006</span>
+            <span>#40</span>
+          </div>
+          <h2>Rifle 58 Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Rifle</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Dark Green</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="airwalk world service hoodie airwalk hoodies/jackets l gray hd-007" data-category="Hoodies/Jackets" data-brand="Airwalk" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-007-front.jpg" alt="Airwalk World Service Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-007</span>
+            <span>#41</span>
+          </div>
+          <h2>Airwalk World Service Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Airwalk</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="sherpa-lined full-zip hoodie unknown hoodies/jackets l navy blue hd-008" data-category="Hoodies/Jackets" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-008-front.jpg" alt="Sherpa-Lined Full-Zip Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-008</span>
+            <span>#42</span>
+          </div>
+          <h2>Sherpa-Lined Full-Zip Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Navy Blue</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="wrangler workwear henley wrangler workwear t-shirts l gray ts-011" data-category="T-Shirts" data-brand="Wrangler Workwear" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-011-front.jpg" alt="Wrangler Workwear Henley">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-011</span>
+            <span>#43</span>
+          </div>
+          <h2>Wrangler Workwear Henley</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Wrangler Workwear</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="class of &#x27;22 hoodie unknown hoodies/jackets l heather gray hd-009" data-category="Hoodies/Jackets" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/hd-009-front.jpg" alt="Class of &#x27;22 Hoodie">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>HD-009</span>
+            <span>#44</span>
+          </div>
+          <h2>Class of &#x27;22 Hoodie</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>Hoodies/Jackets</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Heather Gray</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="il sacro bosco bomarzo t-shirt unknown t-shirts l black ts-012" data-category="T-Shirts" data-brand="Unknown" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-012-front.jpg" alt="Il Sacro Bosco Bomarzo T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-012</span>
+            <span>#45</span>
+          </div>
+          <h2>Il Sacro Bosco Bomarzo T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Unknown</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="columbia plaid button-up columbia button-ups/polos xl blue plaid bu-005" data-category="Button-Ups/Polos" data-brand="Columbia" data-size="XL">
+        <div class="photo">
+          <img src="assets/products/bu-005-front.jpg" alt="Columbia Plaid Button-Up">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>BU-005</span>
+            <span>#46</span>
+          </div>
+          <h2>Columbia Plaid Button-Up</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Columbia</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>XL</dd></div>
+            <div><dt>Color</dt><dd>Blue Plaid</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="nike vintage polo nike button-ups/polos l navy po-003" data-category="Button-Ups/Polos" data-brand="Nike" data-size="L">
+        <div class="photo">
+          <img src="assets/products/po-003-front.jpg" alt="Nike Vintage Polo">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PO-003</span>
+            <span>#47</span>
+          </div>
+          <h2>Nike Vintage Polo</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Nike</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Navy</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="brooks brothers long sleeve polo brooks brothers button-ups/polos m black po-004" data-category="Button-Ups/Polos" data-brand="Brooks Brothers" data-size="M">
+        <div class="photo">
+          <img src="assets/products/po-004-front.jpg" alt="Brooks Brothers Long Sleeve Polo">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PO-004</span>
+            <span>#48</span>
+          </div>
+          <h2>Brooks Brothers Long Sleeve Polo</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Brooks Brothers</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>M</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="tactics white button-up tactics button-ups/polos l white bu-006" data-category="Button-Ups/Polos" data-brand="Tactics" data-size="L">
+        <div class="photo">
+          <img src="assets/products/bu-006-front.jpg" alt="Tactics White Button-Up">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>BU-006</span>
+            <span>#49</span>
+          </div>
+          <h2>Tactics White Button-Up</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Tactics</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>White</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="axdal a/s graphic t-shirt axdal a/s t-shirts m navy ts-013" data-category="T-Shirts" data-brand="Axdal A/S" data-size="M">
+        <div class="photo">
+          <img src="assets/products/ts-013-front.jpg" alt="Axdal A/S Graphic T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-013</span>
+            <span>#50</span>
+          </div>
+          <h2>Axdal A/S Graphic T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Axdal A/S</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>M</dd></div>
+            <div><dt>Color</dt><dd>Navy</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          <details class="more-photos"><summary>View extra photo</summary><div class="extra-gallery"><img src="assets/products/ts-013-back.jpg" alt="Axdal A/S Graphic T-Shirt photo 1"></div></details>
+        </div>
+      </article>
+    
+      <article class="product" data-search="hurley original trademark t-shirt hurley t-shirts l black ts-014" data-category="T-Shirts" data-brand="Hurley" data-size="L">
+        <div class="photo">
+          <img src="assets/products/ts-014-front.jpg" alt="Hurley Original Trademark T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-014</span>
+            <span>#51</span>
+          </div>
+          <h2>Hurley Original Trademark T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Hurley</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="sonoma everyday polo sonoma button-ups/polos l charcoal po-005" data-category="Button-Ups/Polos" data-brand="Sonoma" data-size="L">
+        <div class="photo">
+          <img src="assets/products/po-005-front.jpg" alt="Sonoma Everyday Polo">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>PO-005</span>
+            <span>#52</span>
+          </div>
+          <h2>Sonoma Everyday Polo</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Sonoma</dd></div>
+            <div><dt>Category</dt><dd>Button-Ups/Polos</dd></div>
+            <div><dt>Size</dt><dd>L</dd></div>
+            <div><dt>Color</dt><dd>Charcoal</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+      <article class="product" data-search="outkast flag graphic t-shirt outkast t-shirts xl black ts-015" data-category="T-Shirts" data-brand="Outkast" data-size="XL">
+        <div class="photo">
+          <img src="assets/products/ts-015-front.jpg" alt="Outkast Flag Graphic T-Shirt">
+        </div>
+        <div class="info">
+          <div class="topline">
+            <span>TS-015</span>
+            <span>#53</span>
+          </div>
+          <h2>Outkast Flag Graphic T-Shirt</h2>
+          <dl>
+            <div><dt>Brand</dt><dd>Outkast</dd></div>
+            <div><dt>Category</dt><dd>T-Shirts</dd></div>
+            <div><dt>Size</dt><dd>XL</dd></div>
+            <div><dt>Color</dt><dd>Black</dd></div>
+          </dl>
+          <p class="price">Price: —</p>
+          
+        </div>
+      </article>
+    
+    </div>
+    <div id="empty" class="empty">No matching products.</div>
+  </main>
+  <script>
+const search = document.getElementById('search');
+const category = document.getElementById('category');
+const brand = document.getElementById('brand');
+const size = document.getElementById('size');
+const products = [...document.querySelectorAll('.product')];
+const visibleCount = document.getElementById('visibleCount');
+const empty = document.getElementById('empty');
+
+function filterProducts(){
+  const q = search.value.trim().toLowerCase();
+  let shown = 0;
+  products.forEach(card => {
+    const ok =
+      (!q || card.dataset.search.includes(q)) &&
+      (!category.value || card.dataset.category === category.value) &&
+      (!brand.value || card.dataset.brand === brand.value) &&
+      (!size.value || card.dataset.size === size.value);
+    card.classList.toggle('hidden', !ok);
+    if(ok) shown++;
+  });
+  visibleCount.textContent = shown;
+  empty.classList.toggle('show', shown === 0);
+}
+[search, category, brand, size].forEach(el => el.addEventListener('input', filterProducts));
+filterProducts();
+</script>
+</body>
+</html>

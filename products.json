@@ -1,0 +1,640 @@
+[
+  {
+    "number": 1,
+    "sku": "SH-001",
+    "name": "Vans Essential Shorts",
+    "brand": "Vans",
+    "category": "Shorts",
+    "size": "M",
+    "color": "Dark Green",
+    "images": [
+      "assets/products/sh-001-front.jpg"
+    ]
+  },
+  {
+    "number": 2,
+    "sku": "SH-002",
+    "name": "Nike Basketball Shorts",
+    "brand": "Nike",
+    "category": "Shorts",
+    "size": "M",
+    "color": "Navy",
+    "images": [
+      "assets/products/sh-002-front.jpg"
+    ]
+  },
+  {
+    "number": 3,
+    "sku": "SH-003",
+    "name": "Celtics Basketball Shorts",
+    "brand": "Boston Celtics",
+    "category": "Shorts",
+    "size": "M",
+    "color": "Black / Green",
+    "images": [
+      "assets/products/sh-003-front.jpg"
+    ]
+  },
+  {
+    "number": 4,
+    "sku": "JK-001",
+    "name": "Genuine Leather Jacket",
+    "brand": "E-Wear Products",
+    "category": "Jackets",
+    "size": "M, fits L",
+    "color": "Dark Brown",
+    "images": [
+      "assets/products/jk-001-front.jpg"
+    ]
+  },
+  {
+    "number": 5,
+    "sku": "PT-001",
+    "name": "Burberry London Pants",
+    "brand": "Burberry",
+    "category": "Pants",
+    "size": "Need size",
+    "color": "Brown",
+    "images": [
+      "assets/products/pt-001-front.jpg"
+    ]
+  },
+  {
+    "number": 6,
+    "sku": "SH-004",
+    "name": "Adidas Basketball Shorts",
+    "brand": "Adidas",
+    "category": "Shorts",
+    "size": "M",
+    "color": "Royal Blue",
+    "images": [
+      "assets/products/sh-004-front.jpg"
+    ]
+  },
+  {
+    "number": 7,
+    "sku": "PT-002",
+    "name": "Wrangler Carpenter Jeans",
+    "brand": "Wrangler",
+    "category": "Pants",
+    "size": "34x32",
+    "color": "Medium Wash",
+    "images": [
+      "assets/products/pt-002-front.jpg"
+    ]
+  },
+  {
+    "number": 8,
+    "sku": "PT-003",
+    "name": "Carrera Classic Pants",
+    "brand": "Carrera",
+    "category": "Pants",
+    "size": "34x32",
+    "color": "Navy",
+    "images": [
+      "assets/products/pt-003-front.jpg"
+    ]
+  },
+  {
+    "number": 9,
+    "sku": "SW-001",
+    "name": "Champion Chico State Sweatpants",
+    "brand": "Champion",
+    "category": "Sweatpants",
+    "size": "M",
+    "color": "Black",
+    "images": [
+      "assets/products/sw-001-front.jpg"
+    ]
+  },
+  {
+    "number": 10,
+    "sku": "SW-002",
+    "name": "Harvard University Sweatpants",
+    "brand": "Harvard University",
+    "category": "Sweatpants",
+    "size": "M/L",
+    "color": "Heather Gray",
+    "images": [
+      "assets/products/sw-002-front.jpg"
+    ]
+  },
+  {
+    "number": 11,
+    "sku": "PT-004",
+    "name": "Dickies Work Pants",
+    "brand": "Dickies",
+    "category": "Pants",
+    "size": "34x32",
+    "color": "Navy",
+    "images": [
+      "assets/products/pt-004-front.jpg"
+    ]
+  },
+  {
+    "number": 12,
+    "sku": "PT-005",
+    "name": "Classic Corduroy Pants",
+    "brand": "Unknown",
+    "category": "Pants",
+    "size": "34x32",
+    "color": "Black",
+    "images": [
+      "assets/products/pt-005-front.jpg"
+    ]
+  },
+  {
+    "number": 13,
+    "sku": "PT-006",
+    "name": "Levi's 501 Original Fit Jeans",
+    "brand": "Levi's",
+    "category": "Pants",
+    "size": "36x34",
+    "color": "Light Wash Blue",
+    "images": [
+      "assets/products/pt-006-front.jpg"
+    ]
+  },
+  {
+    "number": 14,
+    "sku": "PT-007",
+    "name": "Carrera Classic Pants",
+    "brand": "Carrera",
+    "category": "Pants",
+    "size": "34x32",
+    "color": "Gray",
+    "images": [
+      "assets/products/pt-007-front.jpg"
+    ]
+  },
+  {
+    "number": 15,
+    "sku": "HD-001",
+    "name": "Eddie Bauer Full-Zip Hoodie",
+    "brand": "Eddie Bauer",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Heather Gray",
+    "images": [
+      "assets/products/hd-001-front.jpg"
+    ]
+  },
+  {
+    "number": 16,
+    "sku": "HD-002",
+    "name": "Dark Green Full-Zip Hoodie",
+    "brand": "Unknown",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Dark Green",
+    "images": [
+      "assets/products/hd-002-front.jpg"
+    ]
+  },
+  {
+    "number": 17,
+    "sku": "FL-001",
+    "name": "Kirkland Quarter-Zip Fleece",
+    "brand": "Kirkland Signature",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Brown",
+    "images": [
+      "assets/products/fl-001-front.jpg"
+    ]
+  },
+  {
+    "number": 18,
+    "sku": "HD-003",
+    "name": "Nike Pullover Hoodie",
+    "brand": "Nike",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Maroon",
+    "images": [
+      "assets/products/hd-003-front.jpg"
+    ]
+  },
+  {
+    "number": 19,
+    "sku": "JK-002",
+    "name": "Gray Puffer Jacket",
+    "brand": "Unknown",
+    "category": "Hoodies/Jackets",
+    "size": "M",
+    "color": "Gray",
+    "images": [
+      "assets/products/jk-002-front.jpg"
+    ]
+  },
+  {
+    "number": 20,
+    "sku": "HD-004",
+    "name": "I Love Italia Hoodie",
+    "brand": "Unknown",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Purple",
+    "images": [
+      "assets/products/hd-004-front.jpg"
+    ]
+  },
+  {
+    "number": 21,
+    "sku": "HD-005",
+    "name": "Billabong Full-Zip Hoodie",
+    "brand": "Billabong",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Light Green",
+    "images": [
+      "assets/products/hd-005-front.jpg"
+    ]
+  },
+  {
+    "number": 22,
+    "sku": "TS-001",
+    "name": "Bob Marley Rebel Music T-Shirt",
+    "brand": "Bob Marley",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Brown",
+    "images": [
+      "assets/products/ts-001-front.jpg"
+    ]
+  },
+  {
+    "number": 23,
+    "sku": "TS-002",
+    "name": "Amsterdam Bicycle T-Shirt",
+    "brand": "Unknown",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Black",
+    "images": [
+      "assets/products/ts-002-front.jpg"
+    ]
+  },
+  {
+    "number": 24,
+    "sku": "BU-001",
+    "name": "Wrangler Western Plaid Shirt",
+    "brand": "Wrangler",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "Black / Gray / White",
+    "images": [
+      "assets/products/bu-001-front.jpg"
+    ]
+  },
+  {
+    "number": 25,
+    "sku": "LS-001",
+    "name": "Wrangler Workwear Long Sleeve Tee",
+    "brand": "Wrangler Workwear",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Navy",
+    "images": [
+      "assets/products/ls-001-front.jpg"
+    ]
+  },
+  {
+    "number": 26,
+    "sku": "TS-003",
+    "name": "Wy'East Education Association T-Shirt",
+    "brand": "Unknown",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Teal Blue",
+    "images": [
+      "assets/products/ts-003-front.jpg"
+    ]
+  },
+  {
+    "number": 27,
+    "sku": "TS-004",
+    "name": "Birdland New York City T-Shirt",
+    "brand": "Birdland",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Black",
+    "images": [
+      "assets/products/ts-004-front.jpg"
+    ]
+  },
+  {
+    "number": 28,
+    "sku": "TS-005",
+    "name": "Outkast Graphic T-Shirt",
+    "brand": "Outkast",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Black",
+    "images": [
+      "assets/products/ts-005-front.jpg"
+    ]
+  },
+  {
+    "number": 29,
+    "sku": "TS-006",
+    "name": "Birdland Jazz Corner T-Shirt",
+    "brand": "Birdland NYC",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Black",
+    "images": [
+      "assets/products/ts-006-front.jpg"
+    ]
+  },
+  {
+    "number": 30,
+    "sku": "TS-007",
+    "name": "Champion Chico State Herencia Hispana Tee",
+    "brand": "Champion",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Red",
+    "images": [
+      "assets/products/ts-007-front.jpg"
+    ]
+  },
+  {
+    "number": 31,
+    "sku": "PO-001",
+    "name": "George Classic Polo Shirt",
+    "brand": "George",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "White",
+    "images": [
+      "assets/products/po-001-front.jpg"
+    ]
+  },
+  {
+    "number": 32,
+    "sku": "TS-008",
+    "name": "Costa Rica Pura Vida T-Shirt",
+    "brand": "Unknown",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Heather Gray",
+    "images": [
+      "assets/products/ts-008-front.jpg"
+    ]
+  },
+  {
+    "number": 33,
+    "sku": "TS-009",
+    "name": "Wave Rider Surf Co. T-Shirt",
+    "brand": "Wave Rider Surf Co.",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Heather Blue / Gray",
+    "images": [
+      "assets/products/ts-009-front.jpg",
+      "assets/products/ts-009-back.jpg"
+    ]
+  },
+  {
+    "number": 34,
+    "sku": "TS-010",
+    "name": "Calvin Klein Essential T-Shirt",
+    "brand": "Calvin Klein",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Red",
+    "images": [
+      "assets/products/ts-010-front.jpg"
+    ]
+  },
+  {
+    "number": 35,
+    "sku": "BU-002",
+    "name": "Eddie Bauer Tropical Button-Up",
+    "brand": "Eddie Bauer",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "Light Blue",
+    "images": [
+      "assets/products/bu-002-front.jpg"
+    ]
+  },
+  {
+    "number": 36,
+    "sku": "BU-003",
+    "name": "GAP Textured Button-Up",
+    "brand": "GAP",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "Charcoal",
+    "images": [
+      "assets/products/bu-003-front.jpg"
+    ]
+  },
+  {
+    "number": 37,
+    "sku": "BU-004",
+    "name": "A.W. Dunmore Button-Up",
+    "brand": "A.W. Dunmore",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "Sage Green",
+    "images": [
+      "assets/products/bu-004-front.jpg"
+    ]
+  },
+  {
+    "number": 38,
+    "sku": "PO-002",
+    "name": "Classic Black Polo",
+    "brand": "Unknown",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "Black",
+    "images": [
+      "assets/products/po-002-front.jpg"
+    ]
+  },
+  {
+    "number": 39,
+    "sku": "FL-002",
+    "name": "Columbia Full-Zip Fleece Jacket",
+    "brand": "Columbia",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Gray",
+    "images": [
+      "assets/products/fl-002-front.jpg"
+    ]
+  },
+  {
+    "number": 40,
+    "sku": "HD-006",
+    "name": "Rifle 58 Hoodie",
+    "brand": "Rifle",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Dark Green",
+    "images": [
+      "assets/products/hd-006-front.jpg"
+    ]
+  },
+  {
+    "number": 41,
+    "sku": "HD-007",
+    "name": "Airwalk World Service Hoodie",
+    "brand": "Airwalk",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Gray",
+    "images": [
+      "assets/products/hd-007-front.jpg"
+    ]
+  },
+  {
+    "number": 42,
+    "sku": "HD-008",
+    "name": "Sherpa-Lined Full-Zip Hoodie",
+    "brand": "Unknown",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Navy Blue",
+    "images": [
+      "assets/products/hd-008-front.jpg"
+    ]
+  },
+  {
+    "number": 43,
+    "sku": "TS-011",
+    "name": "Wrangler Workwear Henley",
+    "brand": "Wrangler Workwear",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Gray",
+    "images": [
+      "assets/products/ts-011-front.jpg"
+    ]
+  },
+  {
+    "number": 44,
+    "sku": "HD-009",
+    "name": "Class of '22 Hoodie",
+    "brand": "Unknown",
+    "category": "Hoodies/Jackets",
+    "size": "L",
+    "color": "Heather Gray",
+    "images": [
+      "assets/products/hd-009-front.jpg"
+    ]
+  },
+  {
+    "number": 45,
+    "sku": "TS-012",
+    "name": "Il Sacro Bosco Bomarzo T-Shirt",
+    "brand": "Unknown",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Black",
+    "images": [
+      "assets/products/ts-012-front.jpg"
+    ]
+  },
+  {
+    "number": 46,
+    "sku": "BU-005",
+    "name": "Columbia Plaid Button-Up",
+    "brand": "Columbia",
+    "category": "Button-Ups/Polos",
+    "size": "XL",
+    "color": "Blue Plaid",
+    "images": [
+      "assets/products/bu-005-front.jpg"
+    ]
+  },
+  {
+    "number": 47,
+    "sku": "PO-003",
+    "name": "Nike Vintage Polo",
+    "brand": "Nike",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "Navy",
+    "images": [
+      "assets/products/po-003-front.jpg"
+    ]
+  },
+  {
+    "number": 48,
+    "sku": "PO-004",
+    "name": "Brooks Brothers Long Sleeve Polo",
+    "brand": "Brooks Brothers",
+    "category": "Button-Ups/Polos",
+    "size": "M",
+    "color": "Black",
+    "images": [
+      "assets/products/po-004-front.jpg"
+    ]
+  },
+  {
+    "number": 49,
+    "sku": "BU-006",
+    "name": "Tactics White Button-Up",
+    "brand": "Tactics",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "White",
+    "images": [
+      "assets/products/bu-006-front.jpg"
+    ]
+  },
+  {
+    "number": 50,
+    "sku": "TS-013",
+    "name": "Axdal A/S Graphic T-Shirt",
+    "brand": "Axdal A/S",
+    "category": "T-Shirts",
+    "size": "M",
+    "color": "Navy",
+    "images": [
+      "assets/products/ts-013-front.jpg",
+      "assets/products/ts-013-back.jpg"
+    ]
+  },
+  {
+    "number": 51,
+    "sku": "TS-014",
+    "name": "Hurley Original Trademark T-Shirt",
+    "brand": "Hurley",
+    "category": "T-Shirts",
+    "size": "L",
+    "color": "Black",
+    "images": [
+      "assets/products/ts-014-front.jpg"
+    ]
+  },
+  {
+    "number": 52,
+    "sku": "PO-005",
+    "name": "Sonoma Everyday Polo",
+    "brand": "Sonoma",
+    "category": "Button-Ups/Polos",
+    "size": "L",
+    "color": "Charcoal",
+    "images": [
+      "assets/products/po-005-front.jpg"
+    ]
+  },
+  {
+    "number": 53,
+    "sku": "TS-015",
+    "name": "Outkast Flag Graphic T-Shirt",
+    "brand": "Outkast",
+    "category": "T-Shirts",
+    "size": "XL",
+    "color": "Black",
+    "images": [
+      "assets/products/ts-015-front.jpg"
+    ]
+  }
+]
